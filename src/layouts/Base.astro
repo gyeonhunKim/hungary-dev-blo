@@ -1,0 +1,74 @@
+---
+import { SITE_TITLE, SITE_DESCRIPTION, AUTHOR, url } from '../consts';
+interface Props { title?: string; description?: string; }
+const { title, description = SITE_DESCRIPTION } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" type="image/svg+xml" href={url('favicon.svg')} />
+  <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={url('rss.xml')} />
+  <link rel="sitemap" href={url('sitemap-index.xml')} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content="ko_KR" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href={url()}>🇭🇺 {SITE_TITLE}</a>
+      <nav>
+        <a href={url()}>글 목록</a>
+        <a href={url('about/')}>소개</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap"><slot /></main>
+  <footer class="wrap site-footer">
+    <p>© {new Date().getFullYear()} {AUTHOR} · 개인 경험을 정리한 블로그이며 의료·법률·세무 조언이 아닙니다.</p>
+  </footer>
+</body>
+</html>
+<style is:global>
+  :root {
+    --bg: #fbfaf7; --text: #23262b; --muted: #6b7078; --line: #e6e2da;
+    --accent: #3d7a4f; --accent-soft: #e9f2eb; --warn: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16181b; --text: #e7e7e4; --muted: #9aa0a6; --line: #2c3036; --accent: #7cc28f; --accent-soft: #1f2b23; --warn: #2e2818; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.8; font-size: 17px; word-break: keep-all; overflow-wrap: break-word; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); }
+  .site-header { border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  .site-header .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; align-items: center; padding-top: 16px; padding-bottom: 16px; }
+  .logo { font-weight: 700; text-decoration: none; color: var(--text); }
+  nav a { margin-left: 16px; text-decoration: none; color: var(--muted); }
+  nav a:first-child { margin-left: 0; }
+  .site-footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); margin-top: 64px; padding-top: 16px; padding-bottom: 32px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; }
+  h2 { font-size: 1.3rem; margin-top: 2.4em; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 1.1rem; margin-top: 1.8em; }
+  img { max-width: 100%; height: auto; }
+  blockquote { margin: 1.5em 0; padding: 12px 16px; background: var(--warn); border-radius: 8px; border: 0; }
+  blockquote p { margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 1.2em 0; font-size: 15px; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+  th { background: var(--accent-soft); }
+  code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 1px 10px; font-size: 13px; margin: 0 6px 6px 0; }
+</style>

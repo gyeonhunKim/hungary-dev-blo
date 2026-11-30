@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_DESCRIPTION } from '../consts';
+import { url } from '../consts';
+import { getPosts } from '../posts';
+const posts = await getPosts();
+const fmt = (d: Date) => d.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+<Base>
+  <p class="intro">{SITE_DESCRIPTION}</p>
+  {posts.length === 0 && <p class="meta">첫 글을 준비하고 있어요. 곧 만나요!</p>}
+  <ul class="post-list">
+    {posts.map((p) => (
+      <li>
+        <span class="tag">{p.data.category}</span>{p.data.draft && <span class="tag">초안</span>}
+        <h2><a href={url(`posts/${p.id}/`)}>{p.data.title}</a></h2>
+        <p>{p.data.description}</p>
+        <time class="meta" datetime={p.data.pubDate.toISOString()}>{fmt(p.data.pubDate)}</time>
+      </li>
+    ))}
+  </ul>
+</Base>
+<style>
+  .intro { color: var(--muted); }
+  .post-list { list-style: none; padding: 0; }
+  .post-list li { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .post-list h2 { border: 0; margin: 4px 0; font-size: 1.25rem; }
+  .post-list h2 a { color: var(--text); text-decoration: none; }
+  .post-list p { margin: 4px 0; }
+</style>
