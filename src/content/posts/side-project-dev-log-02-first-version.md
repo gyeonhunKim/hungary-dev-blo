@@ -6,6 +6,8 @@ category: "부업 개발일지"
 tags: ["Hand in Hand", "부업 개발일지", "Blazor", "C# 웹앱", "1인 개발"]
 ---
 
+> **업데이트 (2026년 11월 30일):** 이 앱은 접고 KChingu로 방향을 바꿨어요. 이유는 [개발일지 #3](../side-project-dev-log-03-kchingu/)에 있어요. 아래 앱 주소는 이제 KChingu로 연결돼요.
+
 [1편](../side-project-dev-log-01-hand-dating-app/)에서 "외모보다 내면을 먼저 보는 데이팅앱"을 만들겠다고 했는데요. 생각보다 빨리, **첫 버전을 만들어서 실제 서버에 올렸습니다.**
 
 👉 **Hand in Hand**: https://116-203-177-11.sslip.io

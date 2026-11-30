@@ -11,6 +11,7 @@ const posts = defineCollection({
     category: z.string(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+    lang: z.string().default('ko'), // language of this post (ko, en, hu, id, es…)
   }),
 });
 
