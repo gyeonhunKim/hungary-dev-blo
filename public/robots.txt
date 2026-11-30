@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gyeonhunkim.github.io/hungary-dev-blog/sitemap-index.xml
+Sitemap: https://gyeonhunkim.github.io/hungary-dev-blo/sitemap-index.xml
