@@ -1,7 +1,7 @@
 ---
 title: "5 Free Korean Word Charts Made by a Korean (Feelings, K-Drama, Travel, Food, K-pop)"
 description: "Five free Korean vocabulary charts by a Korean developer living in Hungary: 45 words with emoji, pronunciation, Hangul and English. Save and share."
-pubDate: 2026-11-30T23:41:00Z
+pubDate: 2026-11-30T23:31:00Z
 category: "KChingu"
 lang: en
 tags: ["learn Korean", "Korean vocabulary", "Korean word chart", "KChingu"]
