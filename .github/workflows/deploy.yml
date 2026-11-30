@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # 매일 한 번 다시 빌드해서 발행일이 된 예약 글을 공개 (UTC 05:17 = 헝가리 오전 6:17)
+    - cron: '17 5 * * *'
 
 permissions:
   contents: read
