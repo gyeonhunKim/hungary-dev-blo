@@ -12,10 +12,8 @@ tags: ["외국인 친구", "한국 여행", "여행 가이드", "KChingu"]
 |---|---|
 | 영어 | [First trip to Korea](https://kchingu.net/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
 | 스페인어 | [Primer viaje a Corea](https://kchingu.net/es/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
-| 포르투갈어 | [Primeira viagem à Coreia](https://kchingu.net/pt/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
 | 인도네시아어 | [Liburan pertama ke Korea](https://kchingu.net/id/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
 | 베트남어 | [Du lịch Hàn Quốc lần đầu](https://kchingu.net/vi/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
-| 태국어 | [เที่ยวเกาหลีครั้งแรก](https://kchingu.net/th/posts/korea-trip-planning-guide/?utm_source=blog&utm_medium=post&utm_campaign=links-ko) |
 
 ## 같이 보내면 좋은 것
 - [7일 일정: 서울·경주·부산](https://kchingu.net/posts/korea-7-day-itinerary/?utm_source=blog&utm_medium=post&utm_campaign=links-ko)
