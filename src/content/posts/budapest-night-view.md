@@ -54,3 +54,5 @@ tags: ["부다페스트 야경", "어부의 요새", "겔레르트 언덕", "부
 ## 마무리
 
 부다페스트에 살면 야경이 일상이 되지만, 손님이 오거나 기분 전환이 필요할 때 다시 보면 여전히 감탄하게 돼요. 추운 날 야경을 봤다면 [부다페스트 온천](../budapest-thermal-baths/)에서 몸을 녹이는 코스도 추천합니다.
+
+외국인 친구에게 보내 줄 **영어 버전 야경 코스**(사진 포함)는 KChingu에 정리해 뒀어요 👉 [The Budapest night walk I take every friend on](https://kchingu.net/posts/hungary-notes-budapest-night-view/?utm_source=blog&utm_medium=post&utm_campaign=hungary-notes)
