@@ -1,7 +1,7 @@
 ---
 title: "Free K-pop Printables: Generations Chart, 2027 Idol Birthday Calendar & Concert Cheat Sheet (PDF)"
 description: "Three free A4 PDFs for K-pop fans: a 1st–5th gen chart (which gen is BTS, TWICE, Stray Kids?), a 2027 birthday calendar for 98 idols with the weekday, and a concert cheat sheet with the Korean you'll hear on stage."
-pubDate: 2026-12-07T06:10:00Z
+pubDate: 2026-12-07T05:35:00Z
 category: "KChingu"
 lang: en
 tags: ["K-pop", "K-pop generations", "idol birthdays", "K-pop concert", "free printable"]
